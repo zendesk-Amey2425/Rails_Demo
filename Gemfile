@@ -37,7 +37,7 @@ group :development, :test do
 
   # RSpec for BDD-style testing — preferred over Minitest for its expressive matchers and
   # clear separation between unit (model) and integration (request) specs
-  gem "rspec-rails", "~> 7.0"
+  gem "rspec-rails", "~> 8.0"
 
   # FactoryBot for test data — keeps specs readable without maintaining raw fixture files
   gem "factory_bot_rails", "~> 6.4"
