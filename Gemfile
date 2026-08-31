@@ -43,7 +43,7 @@ group :development, :test do
   gem "factory_bot_rails", "~> 6.4"
 
   # Faker for realistic test data generation
-  gem "faker", "~> 3.4"
+  gem "faker", "~> 3.8"
 
   # WebMock to stub external HTTP calls (ZenQuotes) so tests never hit real APIs
   gem "webmock", "~> 3.23"
